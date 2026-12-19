@@ -10,4 +10,3 @@ CREATE TABLE IF NOT EXISTS pokerstat
 );
 	use poker;
 	SELECT * FROM pokerstat;
-truncate table pokerstat;
